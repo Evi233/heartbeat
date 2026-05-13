@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit -m 'feat: 初始化 Android 项目基础结构 *)",
+      "Bash(cargo init *)",
+      "Bash(cargo build *)",
+      "Bash(git init *)",
+      "PowerShell(Remove-Item *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
